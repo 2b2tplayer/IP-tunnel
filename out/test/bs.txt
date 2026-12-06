@@ -1,3 +1,0 @@
-# test backslashes
-C:\iptunnel\iptunnel-client.exe
-C:\iptunnel\iptunnel-client.ini
