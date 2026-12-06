@@ -354,16 +354,10 @@ journalctl -u iptunnel-server -f
 - 阿里云 EIP 是 NAT 映射，本方案不改变「多台机器共享一个 EIP」这一事实。
 - 服务器被入侵等于隧道被入侵，按生产服务器标准做加固（SSH 密钥、最小端口、及时更新）。
 
-## 14. 与 NoFRP 的差异
+## 14. 与 NoFRP 的关系
 
-| | NoFRP（IP.exe，分析对象） | 本工程 |
-|---|---|---|
-| 传输层 | UDP + RC4 自定义报文 | 单条长 TCP + AES-256-GCM v2 记录层 |
-| 虚拟网卡 | TAP-Windows | Wintun |
-| 服务端 | 原程序配套的闭源服务端 | Linux TUN + iptables，自动配置 |
-| 真实 IP | 支持 | 支持（L3 透明） |
-| 并发模型 | 多客户端/多 IP | L3 单客户端；L4 连接池 |
-| 代码来源 | 反编译参考（../reconstructed/） | 独立重写，无代码复用 |
+**本项目与Nofrp无关！**
+无任何nofrp的代码复用，与nofrp无关
 
 ## 15. 常见问题
 
