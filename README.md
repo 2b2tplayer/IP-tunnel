@@ -6,7 +6,6 @@ L3 透明模式下，Windows 上的进程看到的来源 IP 就是访问者的�
 - 安装、配置、排错：[USAGE.md](USAGE.md)
 - 线协议细节：[PROTOCOL.md](PROTOCOL.md)
 - 最初的设计草稿（TAP/UDP 时代，仅存历史价值）：[build/p1.md](build/p1.md)
-- 分析对象 NoFRP 的反编译源码在 ../reconstructed/；本工程是独立重写，没有复用其代码。
 
 ## 1. 它解决什么问题
 
